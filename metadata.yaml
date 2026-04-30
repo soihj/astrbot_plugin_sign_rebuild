@@ -3,4 +3,4 @@ desc: 补充原本的签到系统功能 + 塔科夫三狗追踪功能修改版�
 help: 发送/签到帮助 即可以获取使用方法，具体实现功能和使用方法请看README.md
 version: v1.1.0
 author: soihj
-repo: https://github.com/FengYing1314/astrbot_plugin_sign
+repo: https://github.com/soihj/astrbot_plugin_sign_rebuild
